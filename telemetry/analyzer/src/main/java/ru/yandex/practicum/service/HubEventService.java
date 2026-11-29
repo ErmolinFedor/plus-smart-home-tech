@@ -73,8 +73,9 @@ public class HubEventService {
                     .operation(condAvro.getOperation())
                     .value(extractConditionValue(condAvro.getValue()))
                     .build();
-            conditions.put(condAvro.getSensorId(), conditionRepository.save(condition));
+            conditions.put(condAvro.getSensorId(), condition);
         }
+        conditionRepository.saveAll(conditions.values());
 
         Map<String, Action> actions = new HashMap<>();
         for (DeviceActionAvro actAvro : event.getActions()) {
@@ -82,8 +83,9 @@ public class HubEventService {
                     .type(actAvro.getType())
                     .value(actAvro.getValue())
                     .build();
-            actions.put(actAvro.getSensorId(), actionRepository.save(action));
+            actions.put(actAvro.getSensorId(), action);
         }
+        actionRepository.saveAll(actions.values());
 
         Scenario scenario = Scenario.builder()
                 .hubId(hubId)
