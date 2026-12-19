@@ -2,7 +2,6 @@ package ru.yandex.practicum.collector.mapper.impl;
 
 import org.springframework.stereotype.Component;
 import ru.yandex.practicum.collector.dto.MotionSensorEvent;
-import ru.yandex.practicum.collector.dto.SensorEvent;
 import ru.yandex.practicum.collector.dto.SensorEventType;
 import ru.yandex.practicum.collector.mapper.SensorEventMapper;
 import ru.yandex.practicum.kafka.telemetry.event.MotionSensorAvro;

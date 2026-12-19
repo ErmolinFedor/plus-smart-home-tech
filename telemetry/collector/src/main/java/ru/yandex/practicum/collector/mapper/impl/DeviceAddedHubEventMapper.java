@@ -2,7 +2,6 @@ package ru.yandex.practicum.collector.mapper.impl;
 
 import org.springframework.stereotype.Component;
 import ru.yandex.practicum.collector.dto.DeviceAddedEvent;
-import ru.yandex.practicum.collector.dto.HubEvent;
 import ru.yandex.practicum.collector.dto.HubEventType;
 import ru.yandex.practicum.collector.mapper.HubEventMapper;
 import ru.yandex.practicum.kafka.telemetry.event.DeviceAddedEventAvro;
